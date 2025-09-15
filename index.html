@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <title>Mi Escena A-Frame</title>
+    <!-- Importar la librería A-Frame desde CDN -->
+    <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/feiss/aframe-environment-component/dist/aframe-environment-component.min.js"></script>
+  </head>
+  <body>
+    <a-scene>   
+      <a-plane position="0 0 -4" rotation="-90 0 0" width="200" height="200" color="gray"></a-plane>
+      <a-sky color="lightblue"></a-sky>
+      
+
+
+
+    <a-entity 
+    gltf-model="url(models/toyotasupra.glb)" 
+    position="0 0 -3" 
+    scale="50 50 50" 
+    rotation="0 180 0"
+    move-with-keys>
+    </a-entity>
+  </body>
+</html>
